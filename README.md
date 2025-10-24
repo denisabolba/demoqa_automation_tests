@@ -1,2 +1,2 @@
 # Selenium Automation Tests
-Automated UI tests usding Selenium, Cucumber and JUnit.
+Automated UI tests using Selenium, Cucumber and JUnit.
